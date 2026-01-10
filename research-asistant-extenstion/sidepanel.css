@@ -349,3 +349,78 @@ button:active {
 .copy-icon-btn {
     z-index: 11;
 }
+
+
+
+
+
+
+
+
+
+
+
+/* ── Follow-Up Section ── */
+.follow-up-section {
+    display: flex;
+    gap: 0.8rem;
+    margin-top: 2rem;
+    align-items: center;
+}
+
+.follow-up-section input#followUpInput {
+    flex: 1;
+    padding: 1rem 1.2rem;
+    font-size: 1rem;
+    border-radius: var(--radius-md);
+    border: 1.5px solid var(--border-neon);
+    background: var(--bg-glass-strong);
+    color: var(--text-main);
+    backdrop-filter: blur(16px) saturate(180%);
+    box-shadow: inset 0 4px 15px rgba(0,0,0,0.35);
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    caret-color: var(--accent-glow);
+}
+
+.follow-up-section input#followUpInput:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow:
+        inset 0 4px 15px rgba(0,0,0,0.45),
+        0 0 15px rgba(0,245,212,0.35);
+    transform: translateY(-2px);
+}
+
+.follow-up-section button#followUpBtn {
+    padding: 0.95rem 1.8rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: white;
+    border: none;
+    border-radius: var(--radius-pill);
+    cursor: pointer;
+    background: linear-gradient(135deg, var(--primary), #7b72ff 55%, var(--accent));
+    box-shadow: 0 12px 40px -8px rgba(94,96,206,0.7);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.follow-up-section button#followUpBtn:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 24px 60px -12px rgba(94,96,206,0.8),
+                0 0 30px -5px rgba(0,245,212,0.4);
+}
+
+.follow-up-section button#followUpBtn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.25), transparent);
+    transform: translateX(-120%);
+    transition: transform 0.75s ease;
+}
+
+.follow-up-section button#followUpBtn:hover::before {
+    transform: translateX(120%);
+}

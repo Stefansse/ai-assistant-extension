@@ -16,9 +16,7 @@
             <button id="summarizeBtn">Summarize</button>
         </div>
 
-        <!-- ── This is the new premium research notes section ── -->
         <div class="research-notes">
-            
             <textarea 
                 id="notes" 
                 placeholder="Paste or type your research summary here..."
@@ -30,6 +28,12 @@
         </div>
 
         <div id="results"></div>
+
+        <!-- Follow-up input -->
+        <div id="followUpSection" class="follow-up-section" style="display:none;">
+            <input type="text" id="followUpInput" placeholder="Ask a follow-up question..." />
+            <button id="followUpBtn">Ask</button>
+        </div>
     </div>
 
     <script src="sidepanel.js"></script>
