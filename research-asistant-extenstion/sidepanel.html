@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Research Assistant</title>
+    <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Research Assistant</h2>
+        </div>
+
+        <div class="actions">
+            <button id="summarizeBtn">Summarize</button>
+        </div>
+
+        <!-- ── This is the new premium research notes section ── -->
+        <div class="research-notes">
+            
+            <textarea 
+                id="notes" 
+                placeholder="Paste or type your research summary here..."
+            ></textarea>
+        </div>
+
+        <div class="actions save-actions">
+            <button id="saveNotesBtn" class="btn-save">Save Notes</button>
+        </div>
+
+        <div id="results"></div>
+    </div>
+
+    <script src="sidepanel.js"></script>
+</body>
+</html>
